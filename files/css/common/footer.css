@@ -1,0 +1,273 @@
+@charset "UTF-8";
+
+/* フッター
+***************************************************************/
+.footer {
+    width: 100%;
+    padding: 283px 0 30px;
+    text-align: center;
+    letter-spacing: 0.1em;
+}
+
+.footer__nav-container {
+    display: flex;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.footer__nav-container .footer__nav-list {
+    padding: 10px 0 0 52px;
+    text-align: left;
+    border-left: solid 1.5px #333;
+}
+
+.footer__nav-container .footer__nav-list--col-1 {
+    border: none;
+    padding-left: 22px;
+    padding-right: 94px;
+}
+
+.footer__nav-container .footer__nav-list--col-2 {
+    padding-right: 105px;
+}
+
+.footer__nav-container .footer__nav-list--col-3 {
+    padding-right: 114px;
+}
+
+.footer__nav-item a,
+.footer__nav-item--sub a {
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.footer__nav-item a::before {
+    content: "";
+    background-image: url(../../images/footer-arrow.svg);
+    display: inline-block;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 10px;
+    left: -14px;
+    width: 5px;
+    height: 11px;
+}
+
+.footer__company {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.footer__company-logo-img {
+    width: 162px;
+}
+
+.footer__company-name {
+    margin-top: 60px;
+    font-size: 18px;
+}
+
+.footer__company-address {
+    margin-top: 3px;
+}
+
+.footer__company-contact {
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+}
+
+.footer__bottom {
+    margin-top: 40px;
+    position: relative;
+}
+
+.footer__copyright {
+    font-size: 12px;
+    letter-spacing: -0.15px;
+    margin-bottom: 18px;
+}
+
+.footer__sns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    bottom: 1px;
+    left: calc(50% - -321px);
+    transform: translateX(-50%);
+}
+
+.footer__sns-icon {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+
+@media screen and (max-width: 1440px) {
+    .footer {
+        padding: 19.653vw 0 30px;
+        letter-spacing: 0.1em;
+    }
+
+    .footer__nav-container {
+        max-width: 75vw;
+    }
+
+    .footer__nav-container .footer__nav-list {
+        padding: 0.694vw 0 0 3.611vw;
+        border-left: solid 1.5px #333;
+        font-size: 1.111vw;
+    }
+
+    .footer__nav-container .footer__nav-list--col-1 {
+        padding-right: 0.528vw;
+        border: none;
+        padding-left: 1.528vw;
+        width: 15.386vw;
+    }
+
+    .footer__nav-container .footer__nav-list--col-2 {
+        padding-right: 5.292vw;
+        width: 24.409vw;
+    }
+
+    .footer__nav-container .footer__nav-list--col-3 {
+        padding-right: 5.917vw;
+        width: 18.926vw;
+    }
+
+    .footer__nav-container .footer__nav-list--col-4 {
+        text-wrap: nowrap;
+    }
+
+    .footer__nav-item a,
+    .footer__nav-item--sub a {
+        margin-bottom: 1.042vw;
+    }
+
+    .footer__nav-item a::before {
+        top: 0.694vw;
+        left: -0.972vw;
+        width: 0.347vw;
+        height: 0.764vw;
+    }
+
+    .footer__company {
+        margin-top: 4.167vw;
+    }
+
+    .footer__company-logo-img {
+        width: 11.25vw;
+    }
+
+    .footer__company-name {
+        margin-top: 4.167vw;
+        font-size: 1.25vw;
+    }
+
+    .footer__company-address {
+        margin-top: 0.208vw;
+        font-size: 1.111vw;
+    }
+
+    .footer__company-contact {
+        gap: 1.181vw;
+        font-size: 1.111vw;
+    }
+
+    .footer__bottom {
+        margin-top: 2.778vw;
+    }
+
+    .footer__copyright {
+        font-size: 0.833vw;
+        letter-spacing: -0.01vw;
+        margin-bottom: 1.25vw;
+    }
+
+    .footer__sns {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.389vw;
+        position: absolute;
+        bottom: 0.069vw;
+        left: calc(50% - -22.292vw);
+        transform: translateX(-50%);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer__company-logo-img,
+    .footer__company-tel,
+    .footer__sns {
+        z-index: 9999999;
+        position: relative;
+    }
+
+    .footer {
+        padding: 0;
+        position: relative;
+        z-index: 1;
+    }
+
+    .footer__nav-container {
+        display: none;
+    }
+
+    .footer__company-contact {
+        display: block;
+        padding: 3px 0 0 7px;
+        font-size: 14px;
+    }
+
+    .footer__company {
+        text-align: center;
+        margin-top: 45%;
+    }
+
+    .footer__company-logo-img {
+        width: 126px;
+    }
+
+    .footer__company-name {
+        margin-top: 18px;
+        font-size: 18px;
+    }
+
+    .footer__company-address {
+        letter-spacing: 0;
+        font-size: 14px;
+    }
+
+    .footer__sns {
+        position: absolute;
+        bottom: 47px;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 20px;
+    }
+
+    .footer__sns-link--insta img,
+    .footer__sns-link--x img,
+    .footer__sns-link--face img {
+        width: 25px;
+        height: auto;
+    }
+
+    .footer__bottom {
+        margin-top: 63px;
+    }
+
+    .footer__copyright {
+        padding-top: 22px;
+        font-size: 12px;
+    }
+}
